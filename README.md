@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Gurvinder Singh 👋
 
-<!--
-**gmpire-developer/gmpire-developer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Bachelor of Computer Applications (BCA) student at Indira Gandhi National Open University (IGNOU). I'm expanding my skills in software development through coursework and hands-on projects.
 
-Here are some ideas to get you started:
+**What I'm currently focused on:**
+- 🔭 **Programming Languages:** Strengthening my foundational skills in Python, Java, and JavaScript.
+- 🌱 **Web Development:** Building full-stack applications using modern technologies like Next.js, React, and Node.js.
+- ☁️ **Cloud & DevOps:** Gaining practical experience with cloud platforms like AWS and containerization using Docker.
+- 🤖 **AI & ML:** Exploring machine learning principles and applying Python libraries like scikit-learn to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**How I plan to use GitHub:**
+- 🏫 To host my university assignments and academic projects.
+- 👨‍💻 To showcase my personal projects and contributions to build a strong portfolio.
+- 🚀 To collaborate with other developers on open-source initiatives.
+
+**Note on my student status:**
+- Verified as a student through the [GitHub]
